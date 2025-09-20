@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books Review</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minha Lista de Livros</h1>
+        
+        <form id="book-form">
+            <input type="text" id="book-title" placeholder="Nome do livro" required>
+            
+            <div class="rating">
+                <span class="star" data-rating="1">&#9733</span>
+                <span class="star" data-rating="2">&#9733</span>
+                <span class="star" data-rating="3">&#9733</span>
+                <span class="star" data-rating="4">&#9733</span>
+                <span class="star" data-rating="5">&#9733</span>
+            </div>
+            
+            <button type="submit">Adicionar Livros</button>
+        </form>
+
+        <ul id="book-list">
+
+        </ul>
+    
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
